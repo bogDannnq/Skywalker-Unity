@@ -1,0 +1,13 @@
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[尝]ogs/
+/[Vv]isualStudioProjectTemplates/
+.vs/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs

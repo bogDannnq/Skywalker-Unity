@@ -1,0 +1,12 @@
+{
+    "asset": "ac2ae1803d4639f42a4827560affabe5",
+    "fileName": "019ed19a-39ac-79f6-98c8-2c9c30805404.pose.json",
+    "prompt": "A humanoid character standing in a neutral combat-ready idle, breathing slightly, holding a sword in the right hand, subtle weight shifts.",
+    "negativePrompt": "",
+    "model": "unity-text-to-motion",
+    "modelName": "Text to Motion",
+    "customSeed": 1289526465,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "isTrimmed": false
+}

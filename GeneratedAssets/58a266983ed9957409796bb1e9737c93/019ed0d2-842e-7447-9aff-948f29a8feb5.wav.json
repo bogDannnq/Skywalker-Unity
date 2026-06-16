@@ -1,0 +1,15 @@
+{
+    "asset": "58a266983ed9957409796bb1e9737c93",
+    "fileName": "019ed0d2-842e-7447-9aff-948f29a8feb5.wav",
+    "prompt": "Quick whoosh of a melee weapon swinging through the air, fast sharp air swipe, video game attack swing, clean and short, no music",
+    "negativePrompt": "",
+    "model": "elevenlabs-sound-effects-v2",
+    "modelName": "ElevenLabs Sound Effects V2",
+    "customSeed": -1,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "duration": 1.0,
+    "autoTrim": false,
+    "hasReference": false,
+    "voice": ""
+}

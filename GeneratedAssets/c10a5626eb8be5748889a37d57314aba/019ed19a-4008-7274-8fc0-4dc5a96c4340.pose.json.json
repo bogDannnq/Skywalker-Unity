@@ -1,0 +1,12 @@
+{
+    "asset": "c10a5626eb8be5748889a37d57314aba",
+    "fileName": "019ed19a-4008-7274-8fc0-4dc5a96c4340.pose.json",
+    "prompt": "A humanoid character performing a fast one-handed sword slash attack with the right arm, swinging diagonally across the body, then returning to ready stance.",
+    "negativePrompt": "",
+    "model": "unity-text-to-motion",
+    "modelName": "Text to Motion",
+    "customSeed": 2123845564,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "isTrimmed": false
+}

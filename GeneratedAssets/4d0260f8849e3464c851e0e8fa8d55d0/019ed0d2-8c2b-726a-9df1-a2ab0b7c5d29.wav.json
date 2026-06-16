@@ -1,0 +1,15 @@
+{
+    "asset": "4d0260f8849e3464c851e0e8fa8d55d0",
+    "fileName": "019ed0d2-8c2b-726a-9df1-a2ab0b7c5d29.wav",
+    "prompt": "Punchy melee weapon impact hitting an enemy, sharp thud with a meaty crunch and a short metallic tail, video game combat hit feedback, dry and close, no music",
+    "negativePrompt": "",
+    "model": "elevenlabs-sound-effects-v2",
+    "modelName": "ElevenLabs Sound Effects V2",
+    "customSeed": -1,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "duration": 1.0,
+    "autoTrim": false,
+    "hasReference": false,
+    "voice": ""
+}
